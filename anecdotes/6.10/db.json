@@ -1,0 +1,40 @@
+{
+  "anecdotes": [
+    {
+      "content": "If it hurts, do it more often",
+      "id": "1",
+      "votes": 1
+    },
+    {
+      "content": "Adding manpower to a late software project makes it later!",
+      "id": "2",
+      "votes": 1
+    },
+    {
+      "content": "The first 90 percent of the code accounts for the first 90 percent of the development time...",
+      "id": "3",
+      "votes": 9
+    },
+    {
+      "content": "vk",
+      "votes": 7,
+      "id": "T9BYy8BuPoY"
+    },
+    {
+      "content": "vhjbhjg",
+      "votes": 2,
+      "id": "VWfCHV2kTCE"
+    },
+    {
+      "content": "hgghhf",
+      "votes": 5,
+      "id": "f2z9kIsnB-k"
+    },
+    {
+      "content": " cxvds",
+      "votes": 0,
+      "id": "ThyWF2LTH0I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
